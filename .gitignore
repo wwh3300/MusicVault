@@ -1,0 +1,19 @@
+# 个人数据 / 运行时产物（绝不提交）
+data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+covers/
+artists/
+transcode/
+
+# 发布用的可执行文件通过 GitHub Releases 分发，不进入 git 历史
+MusicVault.exe
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
